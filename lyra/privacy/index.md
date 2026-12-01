@@ -1,20 +1,21 @@
 ---
-title: Lyra privacy policy
+title: "Lyra Tutor: English Speaking privacy policy"
 permalink: /lyra/privacy/
 ---
 
-# Lyra privacy policy
+# Lyra Tutor: English Speaking — privacy policy
 
-**Effective date:** 24 November 2026
+**Effective date:** 1 December 2026
 
-Lyra is an app for practising spoken English. Your practice is private, so Lyra is built to
-keep it on your phone. This policy explains, in plain words, what Lyra stores, where it is
-stored, and what the app connects to.
+Lyra Tutor: English Speaking ("Lyra", `com.lyra.tutor` on Google Play) is an app for
+practising spoken English. Your practice is private, so Lyra is built to keep it on your phone.
+This policy explains, in plain words, what Lyra stores, where it is stored, and what the app
+connects to.
 
 ## The short version
 
-- **No account.** Lyra has no sign-in and doesn't ask for your name, email, phone number or
-  date of birth.
+- **No account.** Lyra has no sign-in and doesn't ask for your email, phone number or date of
+  birth. It asks what to call you, and you can skip that; a name you give stays on your phone.
 - **What you say stays on your phone.** Lyra turns your speech into text on the phone and
   works out its replies on the phone. Your voice, what you say and what Lyra replies are not
   sent to us or to anyone else.
@@ -32,6 +33,7 @@ stored, and what the app connects to.
 | What | Why | Where it lives |
 | --- | --- | --- |
 | Your course choice and Setup choices: what you're learning English for, your level, your daily reminder time, whether to keep speeches, and "Ideas first" | To start you in the right place, and to remember your choices | App storage on the phone |
+| **Only if you give one:** the name you'd like Lyra to call you | So Lyra can greet you by name. It isn't put into the AI's instructions or any log | App storage on the phone |
 | Your progress, as numbers, dates and answers: the lessons and classes you finished, the days you practised (your streak) and how many seconds you spoke each day; your first speech's length, word count and pace; your answers to "How confident do you feel?" (1 to 5) and "Did you think in English today?"; how quickly you started speaking in the speak-up steps; and your daily voice practice results (how many words were heard, whether you read the passage cleanly, how strong your voice was) | To show your progress, and how it changes over time | App storage on the phone |
 | Your credits: how many you have, how many ads you've watched today, and whether today's voice practice and workout are paid for | To let you start activities, to charge voice practice and the workout once a day, and to limit ads to 10 a day | App storage on the phone |
 | Your voice choice (which of your phone's voices Lyra uses) | To use the same voice next time | App storage on the phone |
@@ -42,8 +44,9 @@ stored, and what the app connects to.
 **What Lyra doesn't keep:**
 
 - **Recordings, unless you choose to keep some.** While you speak, your voice is held in
-  memory just long enough to turn it into text, and is then thrown away. The one exception is
-  "Then and now" (below), which you turn on yourself.
+  memory just long enough to turn it into text, and is then thrown away. That includes your
+  spoken answers when Lyra first meets you: only the choices they matched, and the name you
+  confirm, are kept. The one exception is "Then and now" (below), which you turn on yourself.
 - **Conversations.** What you say and what Lyra replies in Talk, role-plays, group
   discussions, classes and lessons stays on screen while you're there. It is not saved when
   you leave.
@@ -159,12 +162,12 @@ up. Lyra limits what goes along:
 
 - **The AI parts are never backed up.** They are far too large, and they can be downloaded
   again.
-- **Your progress, course choice and credits are not backed up to your Google account** (cloud
-  backup).
-- **On Android 12 and newer,** your progress, course choice and credits *do* move to your new
+- **Your progress, course choice, name and credits are not backed up to your Google account**
+  (cloud backup).
+- **On Android 12 and newer,** your progress, course choice, name and credits *do* move to your new
   phone if you copy your apps directly from your old phone to the new one (device-to-device
   transfer). Nothing goes through a server you don't control for this.
-- **On Android 11 and older,** your progress, course choice and credits are not included in
+- **On Android 11 and older,** your progress, course choice, name and credits are not included in
   either kind of backup.
 - **Your voice choice, and Lyra's small download and set-up records,** are settings that
   Android may include in a normal backup. They say nothing about your practice.
@@ -179,8 +182,8 @@ All of Lyra's data is on your phone, so you can delete it yourself at any time:
 - **Clear my progress** (Setup → Your progress) deletes all of your progress (lessons and
   classes done, streak, minutes spoken, your answers and practice results) and any speeches you
   kept.
-- **Reset Lyra** (Setup → Start over) deletes your progress, any kept speeches, your course
-  choice and your Setup choices, turns off the daily reminder, and starts Lyra again from the
+- **Reset Lyra** (Setup → Start over) deletes your progress, any kept speeches, your name, your
+  course choice and your Setup choices, turns off the daily reminder, and starts Lyra again from the
   first question. The downloaded AI parts and your credits stay.
 - **Your credits** are removed only when you uninstall Lyra or clear its storage in Android's
   settings; you then start again with 3.
