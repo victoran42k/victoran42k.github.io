@@ -5,7 +5,7 @@ permalink: /lyra/privacy/
 
 # Lyra Tutor: English Speaking — privacy policy
 
-**Effective date:** 1 December 2026
+**Effective date:** 4 December 2026
 
 Lyra Tutor: English Speaking ("Lyra", `com.lyra.tutor` on Google Play) is an app for
 practising spoken English. Your practice is private, so Lyra is built to keep it on your phone.
@@ -35,7 +35,7 @@ connects to.
 | Your course choice and Setup choices: what you're learning English for, your level, your daily reminder time, whether to keep speeches, and "Ideas first" | To start you in the right place, and to remember your choices | App storage on the phone |
 | **Only if you give one:** the name you'd like Lyra to call you | So Lyra can greet you by name. It isn't put into the AI's instructions or any log | App storage on the phone |
 | Your progress, as numbers, dates and answers: the lessons and classes you finished, the days you practised (your streak) and how many seconds you spoke each day; your first speech's length, word count and pace; your answers to "How confident do you feel?" (1 to 5) and "Did you think in English today?"; how quickly you started speaking in the speak-up steps; and your daily voice practice results (how many words were heard, whether you read the passage cleanly, how strong your voice was) | To show your progress, and how it changes over time | App storage on the phone |
-| Your credits: how many you have, how many ads you've watched today, and whether today's voice practice and workout are paid for | To let you start activities, to charge voice practice and the workout once a day, and to limit ads to 10 a day | App storage on the phone |
+| Your credits: how many you have, how many ads you've watched today, and whether today's voice practice and workout are paid for | To let you start activities, to charge voice practice and the workout once a day, and to limit ads to 50 a day | App storage on the phone |
 | Your voice choice (which of your phone's voices Lyra uses) | To use the same voice next time | App storage on the phone |
 | Download and set-up records (which AI files are complete, and whether your phone's graphics chip passed Lyra's self-test) | So Lyra doesn't re-check or re-download files | App storage on the phone |
 | The AI parts: Lyra's brain and ears (see below) | To run the tutor on the phone | App storage on the phone |
