@@ -5,7 +5,7 @@ permalink: /lyra/privacy/
 
 # Lyra Tutor: English Speaking — privacy policy
 
-**Effective date:** 4 December 2026
+**Effective date:** 5 December 2026
 
 Lyra Tutor: English Speaking ("Lyra", `com.lyra.tutor` on Google Play) is an app for
 practising spoken English. Your practice is private, so Lyra is built to keep it on your phone.
@@ -25,8 +25,8 @@ connects to.
   today's workout use one a day. To get more credits you can tap **Watch a short ad**. Only then does Lyra contact
   Google's ad service (AdMob). The ads aren't personalised, and Lyra never gives Google what you
   say or your progress. See "Ads" below.
-- **Lyra goes online only when you tap:** to download Lyra's brain, or to watch an ad. Both
-  are explained below.
+- **Lyra goes online only when you ask:** to download Lyra's brain (all at once, or over 3
+  days if you choose), or to watch an ad. Both are explained below.
 
 ## What Lyra keeps on your phone
 
@@ -37,7 +37,7 @@ connects to.
 | Your progress, as numbers, dates and answers: the lessons and classes you finished, the days you practised (your streak) and how many seconds you spoke each day; your first speech's length, word count and pace; your answers to "How confident do you feel?" (1 to 5) and "Did you think in English today?"; how quickly you started speaking in the speak-up steps; and your daily voice practice results (how many words were heard, whether you read the passage cleanly, how strong your voice was) | To show your progress, and how it changes over time | App storage on the phone |
 | Your credits: how many you have, how many ads you've watched today, and whether today's voice practice and workout are paid for | To let you start activities, to charge voice practice and the workout once a day, and to limit ads to 50 a day | App storage on the phone |
 | Your voice choice (which of your phone's voices Lyra uses) | To use the same voice next time | App storage on the phone |
-| Download and set-up records (which AI files are complete, and whether your phone's graphics chip passed Lyra's self-test) | So Lyra doesn't re-check or re-download files | App storage on the phone |
+| Download and set-up records (which AI files are complete, whether your phone's graphics chip passed Lyra's self-test, and, if you chose to download the brain over three days, which day of the plan it is on and how much that day may fetch) | So Lyra doesn't re-check or re-download files, and carries a three-day download on from where it stopped | App storage on the phone |
 | The AI parts: Lyra's brain and ears (see below) | To run the tutor on the phone | App storage on the phone |
 | **Only if you choose:** recordings of your first-class speech and of a one-minute speech every four weeks ("Then and now") | So you can hear how your speaking has grown | App storage on the phone, not backed up |
 
@@ -82,13 +82,19 @@ tells you why. The microphone is used only while you're speaking to Lyra. Speech
 into text on the phone by a speech model that comes with the app. If you say no, you can type
 to Lyra instead.
 
-## Reminders
+## Reminders and notifications
 
 Lyra can remind you once a day to practise. It's off until you turn it on in Setup and pick a
 time; Android then asks you to allow notifications. The reminder is set on your phone, at the
 time you chose, and only on days you haven't practised yet. Nothing is sent to us or to any
 server, and no push service is used. Turn it off in Setup at any time; Reset Lyra turns it off
 too.
+
+If you choose to download Lyra's brain over 3 days, Android asks you to allow notifications
+then. When a day's part is done, Lyra sets one notification for the next morning (at your
+reminder time, or 9:00) to say the next part is waiting, and one says when the brain is ready.
+They are set on your phone, like the reminder; nothing is sent anywhere. If you refuse, the
+plan still works from Home. They have their own setting in Android, apart from the reminder.
 
 ## What's built in, and what's downloaded
 
@@ -98,13 +104,17 @@ is downloaded later, only if you choose to.
 | Part | What it does | How you get it | From |
 | --- | --- | --- | --- |
 | **Lyra's ears**: NVIDIA Parakeet speech recognition (about 130 MB) | Turns your speech into text, mistakes and all | Comes with the app from Google Play | Google Play |
-| **Lyra's brain**: Google Gemma 4 E2B (about 3.2 GB) | Talks with you and suggests corrections | **Optional download**, started by you in Setup | Hugging Face (huggingface.co) |
+| **Lyra's brain**: Google Gemma 4 E2B (about 3.2 GB) | Talks with you and suggests corrections | **Optional download**, started by you on Home or in Setup | Hugging Face (huggingface.co) |
 | **Lyra's voice**: your phone's own text-to-speech | Reads Lyra's words aloud | Already on your phone; Lyra uses only a voice that runs on the phone | Your phone |
 
 **About the downloads:**
 
-- Nothing downloads by itself. Each download starts only when you tap it, after Lyra shows
+- Nothing downloads unless you ask. A download starts only when you tap it, after Lyra shows
   you its size.
+- You can choose to download the brain **all at once** or **over 3 days**. If you choose 3
+  days, Lyra fetches about a third each day, and each day's part starts by itself while Lyra is
+  open, until the brain is complete or you stop the plan. You can pause, stop, or download the
+  rest at once at any time, on Home or in Setup.
 - It is an ordinary file download. Like any website, Hugging Face sees the usual details of
   the request: your IP address, the file being fetched, and basic technical details of the
   connection.
